@@ -1,0 +1,15 @@
+OBTENIR L'APK GRATUITEMENT (sans rien installer sur votre ordinateur)
+
+1. Créez un compte gratuit sur github.com, puis un nouveau dépôt (bouton « New »), nom au choix.
+2. Dans le dépôt : « Add file » > « Upload files ». Glissez TOUT le contenu de ce dossier
+   (www, package.json, capacitor.config.json et le dossier caché .github), puis « Commit changes ».
+   Si le dossier .github n'a pas été envoyé : « Add file » > « Create new file », tapez le nom
+   .github/workflows/build-apk.yml et collez le contenu de build-apk.yml.txt.
+3. Onglet « Actions » : la construction démarre seule (3 à 6 minutes). Si rien ne démarre,
+   cliquez « Construire l'APK » puis « Run workflow ».
+4. Quand la pastille est verte, ouvrez l'exécution, descendez à « Artifacts » et téléchargez
+   « mini-app-demo-apk » (un .zip contenant app-debug.apk).
+5. Envoyez app-debug.apk sur le téléphone (câble, mail, Drive), ouvrez-le et autorisez
+   « Installer des applications inconnues » pour l'application qui l'ouvre.
+
+Remarque : c'est un APK de test (signature « debug »), parfait pour une démo, mais pas pour le Play Store.
